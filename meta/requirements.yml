@@ -1,5 +1,12 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 1.1.2
 - name: andrewrothstein.dotnet_deps
-  version: 1.1.1
+  src: https://github.com/andrewrothstein/ansible-dotnet_deps.git
+  scm: git
+  version: d4589481b84be3081e6efccaed225f9317f29bfe
+# v1.3.0
 - name: andrewrothstein.bash
-  version: v1.2.2
+  src: https://github.com/andrewrothstein/ansible-bash.git
+  scm: git
+  version: fe9a9379d21843461005e66c1cc7677ffb924b00

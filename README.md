@@ -5,6 +5,28 @@ andrewrothstein.dotnet_install
 
 Installs [dotnet-install](https://dotnet.microsoft.com/en-us/download/dotnet/scripts) scripts and optionally installs a dotnet environment.
 
+Installation
+------------
+
+From git, without contacting Ansible Galaxy. Add this to your `requirements.yml` and run `ansible-galaxy role install -r requirements.yml`:
+
+```yml
+- name: andrewrothstein.dotnet_install
+  src: https://github.com/andrewrothstein/ansible-dotnet_install.git
+  scm: git
+  version: <commit sha>
+```
+
+Use the commit of the [release](https://github.com/andrewrothstein/ansible-dotnet_install/tags) you want. A tag name also works, but a tag can be moved and a commit cannot.
+
+From Ansible Galaxy:
+
+```sh
+ansible-galaxy role install andrewrothstein.dotnet_install
+```
+
+Either way, the roles this one depends on are installed from git at the commits pinned in [meta/requirements.yml](meta/requirements.yml).
+
 Requirements
 ------------
 
